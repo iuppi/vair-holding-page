@@ -1,0 +1,11 @@
+# Internal repo files — not for public serving
+.git/
+.gitignore
+.wrangler/
+.assetsignore
+wrangler.jsonc
+README.md
+
+# Old Pages convention — not used by the new Workers assets binding
+_headers
+_redirects
